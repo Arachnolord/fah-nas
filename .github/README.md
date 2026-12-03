@@ -39,6 +39,14 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 ![App-Katalog](../docs/screenshots/5-apps-katalog.png)
 
+**Schnappschüsse** – die Übersicht zeigt je Ziel, auf welcher Partition die Stände liegen und wie viele es sind; „Alle löschen“ wartet, bis btrfs den Platz wirklich freigegeben hat, und meldet die Belegung vorher und nachher.
+
+![Schnappschüsse – Übersicht mit „Alle löschen“](../docs/screenshots/8-schnappschuesse.png)
+
+**Ausnahmen** – jede Sicherung und Spiegelung nimmt Muster wie `node_modules/` oder `*.tmp` aus; was eine neue Ausnahme trifft, wandert im Ziel in den Papierkorb. Auch Geräte, die selbst auf das NAS schieben, holen ihre Ausnahmen von hier.
+
+![Ausnahmen eines eingehenden Spiegels bearbeiten](../docs/screenshots/9-spiegelung-ausnahmen.png)
+
 **Am Handy** – dieselbe Oberfläche, schmal gesetzt, die Bereiche liegen unten als Leiste.
 
 <img src="../docs/screenshots/6-handy.png" alt="FAH-NAS am Handy" width="260">
