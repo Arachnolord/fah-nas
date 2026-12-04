@@ -43,9 +43,13 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 ![Schnappschüsse – Übersicht mit „Alle löschen“](../docs/screenshots/8-schnappschuesse.png)
 
-**Ausnahmen** – jede Sicherung und Spiegelung nimmt Muster wie `node_modules/` oder `*.tmp` aus; was eine neue Ausnahme trifft, wandert im Ziel in den Papierkorb. Auch Geräte, die selbst auf das NAS schieben, holen ihre Ausnahmen von hier.
+**Ausnahmen** – jede Sicherung und Spiegelung nimmt Muster wie `node_modules/` oder `*.tmp` aus; was eine neue Ausnahme trifft, wandert im Ziel in den Papierkorb. Auch Geräte, die selbst auf das NAS schieben, holen ihre Ausnahmen von hier; den Zielordner wählt man wie überall per „Ordner wählen“. Laufende Spiegelungen zeigen Tempo und Restzeit, Spiegel auf exFAT-Platten legen Namen mit `? : * |` unter gleich aussehenden Ersatzzeichen ab.
 
 ![Ausnahmen eines eingehenden Spiegels bearbeiten](../docs/screenshots/9-spiegelung-ausnahmen.png)
+
+**Festplatte klonen** – eine Platte auf eine größere kopieren, der Mehrplatz geht an eine Partition nach Wahl (z. B. Windows C:); die Vorschau zeigt Quelle und Ziel als Balken, gestartet wird erst nach Eingabe der Seriennummer des Ziels. Auch FAH-NAS selbst zieht so auf eine größere Systemplatte um.
+
+![Festplatte klonen – Vorschau mit Quelle, Ziel und Mehrplatz](../docs/screenshots/10-klonen.png)
 
 **Am Handy** – dieselbe Oberfläche, schmal gesetzt, die Bereiche liegen unten als Leiste.
 
