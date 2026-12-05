@@ -55,6 +55,10 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 ![S.M.A.R.T. – quittierte USB-Platte mit ihren Prüfwerten und Schaltern „Warnen“](../docs/screenshots/11-smart.png)
 
+**Bildschirm am NAS** – steckt ein Monitor oder Fernseher mit Tastatur und Maus am NAS, zeigt es seine Oberfläche dort im Vollbild, ganz ohne weiteres Gerät. Angemeldet wird wie im Browser mit Konto und Passwort, ohne Monitor läuft nichts davon; die Größe lässt sich für den Fernseher einstellen.
+
+![Bildschirm am NAS – Monitor an HDMI erkannt, Anzeige läuft mit 125 %](../docs/screenshots/12-bildschirm.png)
+
 **Am Handy** – dieselbe Oberfläche, schmal gesetzt, die Bereiche liegen unten als Leiste.
 
 <img src="../docs/screenshots/6-handy.png" alt="FAH-NAS am Handy" width="260">
@@ -95,6 +99,7 @@ Welche App die Grafikkarte nutzt, stellst du im App-Editor je Dienst ein.
 - **App-Katalog** für Docker-Apps, eigene Apps aus einer Compose-Datei, Vorlagen aus dem Unraid-Katalog
 - **Virtuelle Maschinen**, **Sicherung und Spiegelung** auf andere NAS, Platten oder Freigaben
 - Externe Laufwerke, Energie-Zeitplan, Wake-on-LAN, USV, Benachrichtigungen
+- **Bildschirm am NAS**: Monitor, Tastatur und Maus anstecken – die Oberfläche erscheint dort im Vollbild
 
 ## Gut zu wissen
 
