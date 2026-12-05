@@ -51,6 +51,10 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 ![Festplatte klonen – Vorschau mit Quelle, Ziel und Mehrplatz](../docs/screenshots/10-klonen.png)
 
+**S.M.A.R.T.** – die Plattengesundheit mit allen Prüfwerten; einen bekannten Wert quittiert man mit einem Klick (gewarnt wird erst wieder, wenn er steigt), einzelne Prüfwerte lassen sich wie bei Unraid für alle Platten oder je Platte abschalten.
+
+![S.M.A.R.T. – quittierte USB-Platte mit ihren Prüfwerten und Schaltern „Warnen“](../docs/screenshots/11-smart.png)
+
 **Am Handy** – dieselbe Oberfläche, schmal gesetzt, die Bereiche liegen unten als Leiste.
 
 <img src="../docs/screenshots/6-handy.png" alt="FAH-NAS am Handy" width="260">
