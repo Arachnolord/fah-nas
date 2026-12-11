@@ -55,9 +55,9 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 ![S.M.A.R.T. – quittierte USB-Platte mit ihren Prüfwerten und Schaltern „Warnen“](../docs/screenshots/11-smart.png)
 
-**Bildschirm am NAS** – steckt ein Monitor oder Fernseher mit Tastatur und Maus am NAS, zeigt es seine Oberfläche dort im Vollbild, ganz ohne weiteres Gerät. Angemeldet wird wie im Browser mit Konto und Passwort, ohne Monitor läuft nichts davon; die Größe lässt sich für den Fernseher einstellen.
+**Bildschirm am NAS** – steckt ein Monitor oder Fernseher mit Tastatur und Maus am NAS, zeigt es seine Oberfläche dort im Vollbild, ganz ohne weiteres Gerät. Angemeldet wird wie im Browser mit Konto und Passwort, ohne Monitor läuft nichts davon; die Größe lässt sich für den Fernseher einstellen. Benutzt niemand Maus oder Tastatur, schaltet es den Monitor nach der eingestellten Zeit dunkel (ab Werk 10 Minuten) – ein Tastendruck oder eine Mausbewegung weckt ihn wieder.
 
-![Bildschirm am NAS – Monitor an HDMI erkannt, Anzeige läuft mit 125 %](../docs/screenshots/12-bildschirm.png)
+![Bildschirm am NAS – Monitor an HDMI erkannt, Anzeige läuft mit 125 %, dunkel nach 10 Minuten ohne Eingabe](../docs/screenshots/12-bildschirm.png)
 
 **Am Handy** – dieselbe Oberfläche, schmal gesetzt, die Bereiche liegen unten als Leiste.
 
