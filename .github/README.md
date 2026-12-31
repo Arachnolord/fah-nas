@@ -3,13 +3,13 @@
 FAH-NAS macht aus einem Mini-PC mit einer internen SSD ein vollwertiges NAS: Freigaben fürs Netz (auch als Time-Machine-
 Ziel), Dateimanager im Browser, Schnappschüsse, Nutzer mit Rollen und Zwei-Faktor-Anmeldung, ein App-Katalog für Docker-
 Apps, virtuelle Maschinen, Sicherung und Spiegelung auf andere Ziele – alles über eine aufgeräumte Oberfläche im Browser,
-auch am Handy. Unterbau ist Ubuntu Server 26.04 LTS.
+auch am Handy. FAH-NAS basiert auf Debian 13.
 
 ## ⬇️ Download
 
-**[FAH-NAS-Installer herunterladen (ISO, ca. 1,8 GB)](https://github.com/Arachnolord/fah-nas/releases/latest/download/FAH-NAS-Installer.iso)**
+**[FAH-NAS-Installer herunterladen (ISO, ca. 0,9 GB)](https://github.com/Arachnolord/fah-nas/releases/latest/download/FAH-NAS-Installer.iso)**
 
-Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · für 64-Bit-PCs (x86-64), Start per UEFI oder BIOS
+Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · für 64-Bit-PCs (x86-64), Start per UEFI (auch mit Secure Boot) oder BIOS
 
 ## So sieht es aus
 
@@ -67,19 +67,18 @@ Alle Versionen: [Releases](https://github.com/Arachnolord/fah-nas/releases) · f
 
 - Einen 64-Bit-PC (x86-64), am besten einen Mini-PC, mit **einer** internen Platte ab 64 GB (256 GB oder mehr empfohlen).
 - 4 GB Arbeitsspeicher (8 GB empfohlen), Netzwerk per Kabel.
-- Einen USB-Stick ab 4 GB für den Installer.
+- Einen USB-Stick ab 2 GB für den Installer. Internet braucht die Installation nicht.
 
 ## Installieren
 
 1. ISO herunterladen und auf einen USB-Stick schreiben, z. B. mit [balenaEtcher](https://etcher.balena.io), Rufus oder
    Ventoy. Vom Stick starten.
-2. Im Menü **„FAH-NAS installieren (Platte wird eingerichtet)“** wählen.
-   **Achtung: die interne Platte wird dabei neu eingerichtet – alles darauf wird gelöscht.** Ausnahme: Liegt darauf schon
-   eine FAH-NAS-Datenpartition, werden die Daten übernommen und nur das System neu aufgesetzt.
-   Gibt es mehrere Platten, hält die Installation mit einer Liste an und rät nie – dann die anderen Platten abziehen.
-3. Der Installer fragt Name, Rechnername, Benutzername und Passwort. Danach zweimal bestätigen
-   („Confirm destructive action“ und am Ende „Reboot Now“).
-4. Nach dem Neustart richtet FAH-NAS sich selbst ein. Danach stehen **Adresse und Startcode auf dem Bildschirm**.
+2. Der Installer prüft den Stick und fragt nach Platte, Rechnername, Benutzername und Passwort.
+   **Achtung: Eine neue Platte wird komplett gelöscht.** Liegt darauf schon ein FAH-NAS, ist „Daten behalten, nur das System
+   erneuern“ vorausgewählt. Bei mehreren Platten wählst du selbst aus, geraten wird nie.
+3. Die Zusammenfassung zeigt, was passiert. Erst mit **„Installieren“** wird etwas geschrieben, das dauert rund fünf Minuten.
+4. Stick abziehen, das Gerät startet neu und richtet sich in zwei bis drei Minuten fertig ein. Danach stehen **Adresse und
+   Startcode auf dem Bildschirm**.
 5. Adresse im Browser öffnen (z. B. `https://192.168.1.20:8443`), die Zertifikatswarnung bestätigen (selbst
    ausgestellt), Startcode eingeben und den ersten Admin anlegen. Fertig.
 
@@ -109,9 +108,10 @@ Welche App die Grafikkarte nutzt, stellst du im App-Editor je Dienst ein.
 
 ## Fremdbestandteile
 
-Ubuntu Server 26.04 LTS (Canonical, freie Lizenzen der jeweiligen Pakete). Ortsdaten: DB-IP.com Country/City Lite
+FAH-NAS basiert auf Debian 13, ist aber kein Produkt des Debian-Projekts. Debian ist eine eingetragene Marke der Software in
+the Public Interest, Inc. Lizenzen und Fundstellen der Quelltexte: [LIZENZHINWEISE.txt](../iso/payload/LIZENZHINWEISE.txt). Ortsdaten: DB-IP.com Country/City Lite
 (CC BY 4.0), Karte: Natural Earth (gemeinfrei) – Einzelheiten in [LICENSE-HINWEIS.md](../LICENSE-HINWEIS.md).
 
 ---
 
-© 2026 Fabian Hammer – Alle Rechte vorbehalten. Inoffiziell; nicht verbunden mit Canonical, Unraid oder UGREEN.
+© 2026 Fabian Hammer – Alle Rechte vorbehalten. Inoffiziell; nicht verbunden mit dem Debian-Projekt, Unraid oder UGREEN.
